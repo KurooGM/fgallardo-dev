@@ -111,7 +111,10 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--li
 .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
 .stack h3{font-family:var(--mono);font-size:.78rem;color:var(--accent2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--mono);font-size:.78rem;padding:5px 11px;border:1px solid var(--line);border-radius:7px;background:#0b121b;color:var(--text);transition:.25s var(--ease)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.78rem;padding:6px 12px;border:1px solid var(--line);border-radius:7px;background:#0b121b;color:var(--text);transition:.25s var(--ease)}
+.chip .ic{width:16px;height:16px;flex:none;display:block}
+.chip .ic.lt{background:#e8eef5;border-radius:4px;padding:1px;box-sizing:content-box}
+.chip:hover .ic{transform:scale(1.15);transition:transform .25s var(--ease)}
 .chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);box-shadow:0 4px 14px rgba(61,255,176,.12)}
 
 .job{display:grid;gap:6px}
@@ -244,15 +247,15 @@ footer{padding:34px 0;text-align:center;font-family:var(--mono);font-size:.75rem
     <h2 class="reveal" data-i18n="h_stack"></h2>
     <div class="stack">
       <div class="card reveal"><h3>Frontend</h3><div class="chips">
-        <span class="chip">Vue.js</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Bootstrap</span><span class="chip">Figma</span></div></div>
+        <span class="chip"><img class="ic" src="icons/vuejs.svg" alt="" width="16" height="16" loading="lazy">Vue.js</span><span class="chip"><img class="ic" src="icons/javascript.svg" alt="" width="16" height="16" loading="lazy">JavaScript</span><span class="chip"><img class="ic" src="icons/html5.svg" alt="" width="16" height="16" loading="lazy">HTML</span><span class="chip"><img class="ic" src="icons/css3.svg" alt="" width="16" height="16" loading="lazy">CSS</span><span class="chip"><img class="ic" src="icons/bootstrap.svg" alt="" width="16" height="16" loading="lazy">Bootstrap</span><span class="chip"><img class="ic" src="icons/figma.svg" alt="" width="16" height="16" loading="lazy">Figma</span></div></div>
       <div class="card reveal" style="--d:.08s"><h3>Backend</h3><div class="chips">
-        <span class="chip">Symfony</span><span class="chip">PHP</span><span class="chip">C#</span><span class="chip">Odoo</span></div></div>
+        <span class="chip"><img class="ic lt" src="icons/symfony.svg" alt="" width="16" height="16" loading="lazy">Symfony</span><span class="chip"><img class="ic" src="icons/php.svg" alt="" width="16" height="16" loading="lazy">PHP</span><span class="chip"><img class="ic" src="icons/csharp.svg" alt="" width="16" height="16" loading="lazy">C#</span><span class="chip">Odoo</span></div></div>
       <div class="card reveal" style="--d:.16s"><h3 data-i18n="st_data"></h3><div class="chips">
-        <span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip" data-i18n="c_rel"></span></div></div>
+        <span class="chip">SQL</span><span class="chip"><img class="ic" src="icons/mysql.svg" alt="" width="16" height="16" loading="lazy">MySQL</span><span class="chip"><img class="ic lt" src="icons/mariadb.svg" alt="" width="16" height="16" loading="lazy">MariaDB</span><span class="chip" data-i18n="c_rel"></span></div></div>
       <div class="card reveal"><h3>DevOps &amp; Cloud</h3><div class="chips">
-        <span class="chip">Docker</span><span class="chip">AWS</span><span class="chip">Nginx</span><span class="chip">Apache</span><span class="chip">Linux</span><span class="chip">Codemagic</span></div></div>
+        <span class="chip"><img class="ic" src="icons/docker.svg" alt="" width="16" height="16" loading="lazy">Docker</span><span class="chip"><img class="ic lt" src="icons/amazonwebservices.svg" alt="" width="16" height="16" loading="lazy">AWS</span><span class="chip"><img class="ic" src="icons/nginx.svg" alt="" width="16" height="16" loading="lazy">Nginx</span><span class="chip"><img class="ic" src="icons/apache.svg" alt="" width="16" height="16" loading="lazy">Apache</span><span class="chip"><img class="ic" src="icons/linux.svg" alt="" width="16" height="16" loading="lazy">Linux</span><span class="chip">Codemagic</span></div></div>
       <div class="card reveal" style="--d:.08s"><h3 data-i18n="st_tools"></h3><div class="chips">
-        <span class="chip">Git</span><span class="chip">Bitbucket</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">VS Code</span><span class="chip">Visual Studio</span></div></div>
+        <span class="chip"><img class="ic" src="icons/git.svg" alt="" width="16" height="16" loading="lazy">Git</span><span class="chip"><img class="ic" src="icons/bitbucket.svg" alt="" width="16" height="16" loading="lazy">Bitbucket</span><span class="chip"><img class="ic" src="icons/jira.svg" alt="" width="16" height="16" loading="lazy">Jira</span><span class="chip"><img class="ic" src="icons/confluence.svg" alt="" width="16" height="16" loading="lazy">Confluence</span><span class="chip"><img class="ic" src="icons/vscode.svg" alt="" width="16" height="16" loading="lazy">VS Code</span><span class="chip"><img class="ic" src="icons/visualstudio.svg" alt="" width="16" height="16" loading="lazy">Visual Studio</span></div></div>
       <div class="card reveal" style="--d:.16s"><h3 data-i18n="st_conc"></h3><div class="chips">
         <span class="chip">OOP</span><span class="chip" data-i18n="c_web"></span><span class="chip" data-i18n="c_auto"></span><span class="chip" data-i18n="c_ai"></span></div></div>
     </div>
