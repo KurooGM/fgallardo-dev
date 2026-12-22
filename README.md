@@ -1,6 +1,6 @@
 # fgallardo-dev
 
-Personal portfolio of Franc Gallardo, junior web developer.
+Personal portfolio of Francisco Gallardo Marin, junior web developer.
 
 Live: https://fgallardo-dev.vercel.app
 
