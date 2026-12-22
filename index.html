@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Franc Gallardo · Web Developer</title>
-<meta name="description" content="Portfolio of Franc Gallardo, junior web developer. Vue.js, Symfony, Docker, AWS and AI automation.">
+<title>Franc Gallardo · Web Developer &amp; DevOps</title>
+<meta name="description" content="Portfolio of Franc Gallardo, junior web developer and DevOps. Vue.js, Symfony, Docker, Kubernetes, AWS, CI/CD and AI automation.">
 <meta name="theme-color" content="#0a0e14">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -116,6 +116,11 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--li
 .facts li:hover .fi{border-color:var(--accent);box-shadow:0 0 16px rgba(61,255,176,.18);transform:translateY(-2px)}
 .facts .k{display:block;color:var(--muted);font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:.12em;margin-bottom:1px}
 .facts .v{display:block;color:var(--text);line-height:1.45}
+.langs{list-style:none;display:grid;gap:5px;margin-top:3px}
+.langs li{display:flex;align-items:center;gap:9px}
+.langs .flag{flex:none;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.langs em{font-style:normal;color:var(--muted);font-size:.74rem}
+.langs em::before{content:"· "}
 
 .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
 .stack h3{font-family:var(--mono);font-size:.78rem;color:var(--accent2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px}
@@ -246,7 +251,7 @@ footer{padding:34px 0;text-align:center;font-family:var(--mono);font-size:.75rem
           <li><span class="fi"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><b class="k" data-i18n="f1k"></b><span class="v" data-i18n="f1v"></span></div></li>
           <li><span class="fi"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></span><div><b class="k" data-i18n="f2k"></b><span class="v" data-i18n="f2v"></span></div></li>
           <li><span class="fi"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><div><b class="k" data-i18n="f3k"></b><span class="v" data-i18n="f3v"></span></div></li>
-          <li><span class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><div><b class="k" data-i18n="f4k"></b><span class="v" data-i18n="f4v"></span></div></li>
+          <li><span class="fi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><div><b class="k" data-i18n="f4k"></b><ul class="langs"><li><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg><span data-i18n="l_esn"></span><em data-i18n="l_esl"></em></li><li><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true"><rect width="30" height="20" fill="#fcdd09"/><rect y="2.2222222222222223" width="30" height="2.2222222222222223" fill="#da121a"/><rect y="6.666666666666667" width="30" height="2.2222222222222223" fill="#da121a"/><rect y="11.11111111111111" width="30" height="2.2222222222222223" fill="#da121a"/><rect y="15.555555555555555" width="30" height="2.2222222222222223" fill="#da121a"/></svg><span data-i18n="l_can"></span><em data-i18n="l_cal"></em></li><li><svg class="flag" viewBox="0 0 60 40" width="24" height="16" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg><span data-i18n="l_enn"></span><em data-i18n="l_enl"></em></li><li><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#bc002d"/></svg><span data-i18n="l_jan"></span><em data-i18n="l_jal"></em></li></ul></div></li>
         </ul>
       </div>
     </div>
@@ -330,13 +335,13 @@ footer{padding:34px 0;text-align:center;font-family:var(--mono);font-size:.75rem
 const T={
 en:{
  nav_about:"about",nav_stack:"stack",nav_exp:"experience",nav_proj:"projects",nav_edu:"education",nav_contact:"contact",
- roles:["Junior web developer","Full stack","DevOps","AI automation"],
- lead:"Web Development student and developer intern at Spotlio. I work across Vue.js on the front end, Symfony on the back end, and Docker, Kubernetes and AWS for deployment with GitHub Actions pipelines, and I enjoy automating repetitive work.",
+ roles:["Web Developer & DevOps","Full Stack","CI/CD & Cloud","AI Automation"],
+ lead:"Web Development student and developer intern at Spotlio. I work across Vue.js on the front end, Symfony on the back end, and DevOps to ship it: Docker, Kubernetes, AWS and CI/CD pipelines with GitHub Actions. I enjoy automating repetitive work.",
  cta1:"View projects",cta2:"Get in touch",badge:"DAW · 2nd year",t1:"Dev intern @ Spotlio",t2:"Studying DAW",
  h_about:"about",about1:"Hi, I'm Franc, a web developer currently living in Girona. I reinvented myself to build software: I'm now in the second year of the Higher Degree in Web Application Development, and I work as a developer intern at Spotlio, building automation tools.",
- about2:"My focus is full stack development: I like understanding every layer of an application, from the interface to the server it runs on. Lately I'm especially interested in automation, and I'm open to exploring new fields.",
+ about2:"My focus is full stack development: I like understanding every layer of an application, from the interface to the server and the pipeline that deploys it. Lately I'm especially interested in automation, and I'm open to exploring new fields.",
  about3:"Outside of code, I enjoy video: I took a camera course at RGB and I'm learning to edit in DaVinci Resolve. I also keep studying Japanese.",
- f1k:"location",f1v:"Girona, Spain",f2k:"studying",f2v:"Web App Development (2nd year)",f3k:"now",f3v:"Developer intern at Spotlio",f4k:"languages",f4v:"Spanish and Catalan (native), English (conversational), Japanese (JLPT N4)",
+ f1k:"location",f1v:"Girona, Spain",f2k:"studying",f2v:"Web App Development (2nd year)",f3k:"now",f3v:"Developer intern at Spotlio",f4k:"languages",l_esn:"Spanish",l_esl:"Native",l_can:"Catalan",l_cal:"Native",l_enn:"English",l_enl:"Conversational",l_jan:"Japanese",l_jal:"JLPT N4",
  h_stack:"stack",st_data:"Data",st_tools:"Tools",st_conc:"Concepts",c_rel:"Relational modelling",c_web:"Web apps",c_auto:"Automation",c_ai:"Applied AI",
  h_exp:"experience",job_t:"Developer Intern",live:"current",job_when:"2026 — present",
  job_sub:"Pricing, commerce, websites and mobile apps platform for ski resorts, parks and attractions.",
@@ -355,13 +360,13 @@ en:{
 },
 es:{
  nav_about:"sobre-mí",nav_stack:"stack",nav_exp:"experiencia",nav_proj:"proyectos",nav_edu:"formación",nav_contact:"contacto",
- roles:["Desarrollador web junior","Full stack","DevOps","Automatización con IA"],
- lead:"Estudiante de desarrollo web y developer en prácticas en Spotlio. Me muevo entre Vue.js en el front, Symfony en el back y Docker, Kubernetes y AWS para el despliegue con pipelines de GitHub Actions, y me gusta automatizar lo repetitivo.",
+ roles:["Desarrollador Web & DevOps","Full Stack","CI/CD y Cloud","Automatización con IA"],
+ lead:"Estudiante de desarrollo web y developer en prácticas en Spotlio. Me muevo entre Vue.js en el front, Symfony en el back y DevOps para llevarlo a producción: Docker, Kubernetes, AWS y pipelines CI/CD con GitHub Actions. Me gusta automatizar lo repetitivo.",
  cta1:"Ver proyectos",cta2:"Contactar",badge:"DAW · 2.º curso",t1:"Prácticas @ Spotlio",t2:"Cursando DAW",
  h_about:"sobre-mí",about1:"Hola, soy Franc, desarrollador web actualmente viviendo en Girona. Me reinventé para dedicarme a desarrollar software: ahora curso el segundo año del Grado Superior en Desarrollo de Aplicaciones Web y trabajo como developer en prácticas en Spotlio, construyendo herramientas de automatización.",
- about2:"Mi enfoque es el desarrollo full stack: me gusta entender todas las capas de una aplicación, desde la interfaz hasta el servidor donde se ejecuta. Últimamente me interesa especialmente la automatización, y estoy abierto a explorar nuevos campos.",
+ about2:"Mi enfoque es el desarrollo full stack: me gusta entender todas las capas de una aplicación, desde la interfaz hasta el servidor y el pipeline que lo despliega. Últimamente me interesa especialmente la automatización, y estoy abierto a explorar nuevos campos.",
  about3:"Fuera del código disfruto con el vídeo: hice un curso de cámara en RGB y estoy aprendiendo a editar con DaVinci Resolve. Y sigo estudiando japonés.",
- f1k:"ubicación",f1v:"Girona, España",f2k:"estudios",f2v:"Desarrollo de Aplicaciones Web (2.º)",f3k:"ahora",f3v:"Developer en prácticas en Spotlio",f4k:"idiomas",f4v:"Español y catalán (nativo), inglés (conversacional), japonés (JLPT N4)",
+ f1k:"ubicación",f1v:"Girona, España",f2k:"estudios",f2v:"Desarrollo de Aplicaciones Web (2.º)",f3k:"ahora",f3v:"Developer en prácticas en Spotlio",f4k:"idiomas",l_esn:"Español",l_esl:"Nativo",l_can:"Catalán",l_cal:"Nativo",l_enn:"Inglés",l_enl:"Conversacional",l_jan:"Japonés",l_jal:"JLPT N4",
  h_stack:"stack",st_data:"Datos",st_tools:"Herramientas",st_conc:"Conceptos",c_rel:"Modelado relacional",c_web:"Apps web",c_auto:"Automatización",c_ai:"IA aplicada",
  h_exp:"experiencia",job_t:"Developer en prácticas",live:"actual",job_when:"2026 — actualidad",
  job_sub:"Plataforma de pricing, e-commerce, webs y apps móviles para estaciones de esquí, parques y atracciones.",
