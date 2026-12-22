@@ -51,8 +51,9 @@ nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
 nav ul a:hover,nav ul a.on{color:var(--accent)}
 nav ul a:hover::after,nav ul a.on::after{width:100%}
 .lang-sw{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px;background:rgba(15,22,32,.8);font-family:var(--mono);font-size:.74rem;position:relative}
-.lang-sw button{all:unset;cursor:pointer;padding:3px 11px;border-radius:99px;color:var(--muted);position:relative;z-index:1;transition:color .3s}
+.lang-sw button{all:unset;cursor:pointer;display:flex;align-items:center;gap:7px;padding:3px 11px;border-radius:99px;color:var(--muted);position:relative;z-index:1;transition:color .3s}
 .lang-sw button.on{color:#04120c;font-weight:700}
+.lang-sw .flag{border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.2);flex:none}
 .lang-sw .pill{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);background:var(--accent);border-radius:99px;transition:transform .35s var(--ease)}
 .lang-sw[data-l="es"] .pill{transform:translateX(100%)}
 
@@ -207,8 +208,8 @@ footer{padding:34px 0;text-align:center;font-family:var(--mono);font-size:.75rem
     </ul>
     <div class="lang-sw" id="lang" data-l="en" role="group" aria-label="Language">
       <span class="pill"></span>
-      <button data-l="en" class="on">EN</button>
-      <button data-l="es">ES</button>
+      <button data-l="en" class="on"><svg class="flag" viewBox="0 0 60 40" width="20" height="14" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="7"/></svg>EN</button>
+      <button data-l="es"><svg class="flag" viewBox="0 0 30 20" width="20" height="14" aria-hidden="true"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg>ES</button>
     </div>
   </div>
 </nav>
@@ -348,7 +349,7 @@ en:{
  e3t:"East Asian Studies",e3s:"University of Seville",e3w:"Not completed",
  h_contact:"contact",contact_p:"Looking for someone to join your team? Let's talk.",
  footer:"© 2026 Franc Gallardo",
- title:"Franc Gallardo · Web Developer"
+ title:"Franc Gallardo · Web Developer & DevOps"
 },
 es:{
  nav_about:"sobre-mí",nav_stack:"stack",nav_exp:"experiencia",nav_proj:"proyectos",nav_edu:"formación",nav_contact:"contacto",
@@ -372,7 +373,7 @@ es:{
  e3t:"Estudios de Asia Oriental",e3s:"Universidad de Sevilla",e3w:"No terminado",
  h_contact:"contacto",contact_p:"¿Buscas a alguien para tu equipo? Hablemos.",
  footer:"© 2026 Franc Gallardo",
- title:"Franc Gallardo · Desarrollador web"
+ title:"Franc Gallardo · Desarrollador web & DevOps"
 }};
 
 let lang="en", typer=0;
